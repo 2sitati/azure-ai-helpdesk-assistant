@@ -207,6 +207,25 @@ traces
 | order by timestamp desc
 ```
 
+## Implementation Evidence
+
+The following screenshots document the main stages of the project, from Azure resource configuration to successful API testing and GitHub publication.
+
+| No. | Implementation Stage | Evidence |
+|---|---|---|
+| 01 | Foundry project setup | [View screenshot](docs/screenshots/01-foundry-project-overview.jpeg) |
+| 02 | GPT-5 mini deployment | [View screenshot](docs/screenshots/02-foundry-gpt-5-mini-playground.jpeg) |
+| 03 | Blob document storage | [View screenshot](docs/screenshots/03-blob-container-support-documents.jpeg) |
+| 04 | Search indexing | [View screenshot](docs/screenshots/04-search-indexer-success.jpeg) |
+| 05 | Function App creation | [View screenshot](docs/screenshots/05-function-app-created.jpeg) |
+| 06 | Local API testing | [View screenshot](docs/screenshots/06-local-api-test.jpeg) |
+| 07 | Azure Function deployment | [View screenshot](docs/screenshots/07-function-app-deployed.jpeg) |
+| 08 | Live Wi-Fi testing | [View screenshot](docs/screenshots/08-live-api-test-wifi.jpeg) |
+| 09 | Live VPN testing | [View screenshot](docs/screenshots/09-live-api-test-vpn.jpeg) |
+| 10 | Out-of-scope question handling | [View screenshot](docs/screenshots/10-live-api-test-out-of-scope.jpeg) |
+| 11 | Application Insights monitoring | [View screenshot](docs/screenshots/11-application-insights-requests.jpeg) |
+| 12 | GitHub publication | [View screenshot](docs/screenshots/12-github-repository-overview.jpeg) |
+
 ## Cost management and current status
 
 The project was deployed and demonstrated using Azure resources. Once implementation and testing were complete, the project resource groups were deleted to avoid continued infrastructure and model usage costs.
